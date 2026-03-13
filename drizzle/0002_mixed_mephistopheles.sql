@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX "unique_user_title" ON "posts" USING btree ("title","author_id");
